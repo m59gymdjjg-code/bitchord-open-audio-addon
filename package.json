@@ -1,0 +1,9 @@
+{
+  "name": "bitchord-open-audio-addon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BitChord addon for openly licensed audio hosted on Internet Archive",
+  "scripts": {"start": "node server.mjs", "test": "node --test"},
+  "engines": {"node": ">=20"}
+}
